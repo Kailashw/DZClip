@@ -17,6 +17,30 @@ Select the installer that matches your operating system. You can verify the inte
 
 ---
 
+## Screenshots
+
+Taken from the running app on macOS, with demo clipboard data.
+
+| History panel | Search with match highlighting | Light theme |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/03-history-dark.png" width="260" alt="History panel with pinned and recent items"> | <img src="docs/screenshots/04-search.png" width="260" alt="Searching the history for git"> | <img src="docs/screenshots/05-history-light.png" width="260" alt="History panel in the light theme"> |
+
+| First-run guide | Shortcut legend |
+| :---: | :---: |
+| <img src="docs/screenshots/01-onboarding-welcome.png" width="260" alt="Onboarding welcome step"> | <img src="docs/screenshots/02-onboarding-shortcuts.png" width="260" alt="Keyboard shortcut legend"> |
+
+### Preferences
+
+| General | Storage |
+| :---: | :---: |
+| <img src="docs/screenshots/06-preferences-general.png" width="400" alt="Preferences, General tab"> | <img src="docs/screenshots/06-preferences-storage.png" width="400" alt="Preferences, Storage tab"> |
+| **Appearance** | **Pins** |
+| <img src="docs/screenshots/06-preferences-appearance.png" width="400" alt="Preferences, Appearance tab"> | <img src="docs/screenshots/06-preferences-pins.png" width="400" alt="Preferences, Pins tab"> |
+| **Ignore** | **Advanced** |
+| <img src="docs/screenshots/06-preferences-ignore.png" width="400" alt="Preferences, Ignore tab"> | <img src="docs/screenshots/06-preferences-advanced.png" width="400" alt="Preferences, Advanced tab"> |
+
+---
+
 ## What's implemented
 
 - **Clipboard history** — polls the system clipboard every 600ms, dedupes (bumping a per-item copy count), stores locally
